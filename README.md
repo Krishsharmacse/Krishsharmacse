@@ -1,218 +1,288 @@
-<h1 align="center">Hi 👋, I'm Krish Sharma</h1>
-<h3 align="center">
-  Generative AI & Machine Learning Developer | Software Engineer
-</h3>
+# Hi 👋, I'm Krish Sharma
 
-<p align="center">
-  <img
-    src="https://komarev.com/ghpvc/?username=Krishsharmacse&label=Profile%20views&color=0e75b6&style=flat&base=200000"
-    alt="KrishSharma"
-  />
-</p>
+### Software Engineer | Generative AI & Machine Learning | Backend Engineering | Digital Forensics
+
+\<p align="center">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=Krishsharmacse&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=Krishsharmacse\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile Views" />
+\</p>
 
 ---
 
 ## 🚀 About Me
 
-- 🔭 Currently working on **Agentic AI, Generative AI & Scalable Backend Systems**
-- 🌱 Learning **Advanced RAG, MCP (Model Context Protocol), System Design & Cloud DevOps**
-- 👯 Open to collaboration on **GenAI, ML, NLP & Full-Stack AI projects**
-- 🤝 Looking for help with **scalable AI systems & inference optimization**
-- 💬 Ask me about **GenAI, LLMs, FastAPI, Node.js, Docker, RAG & ML**
-- 📫 Reach me at **krishsharma1062@gmail.com**
-- 📍 New Delhi, India 
-- 🌐 **[View My Portfolio](https://krish-sharma-portfolio.vercel.app/)**
-- ⚡ Fun fact: *I think I am funny 😄*
+I'm a Software Engineer passionate about building intelligent applications, scalable backend systems, and AI-powered solutions.
+
+- 🔭 Working on **Agentic AI, Generative AI, RAG Systems & Scalable Backend Applications**
+- 🌱 Exploring **Advanced RAG, MCP, LLM Fine-Tuning, System Design & Cloud Technologies**
+- 💻 Experienced in developing production AI applications and REST APIs.
+- 🤖 Interested in **LLMs, Multi-Agent Systems, NLP, Deep Learning & AI Automation**
+- 🔐 Hands-on exposure to **Cyber Forensics, OSINT, Malware Analysis & Security Investigation**
+- 👯 Open to collaborating on AI/ML, GenAI and backend engineering projects.
+- 📫 Email: [**krishsharma1062@gmail.com**](mailto\:krishsharma1062@gmail.com)
+- 📍 New Delhi, India
+- 🌐 Portfolio: [Visit My Portfolio](https://krish-sharma-portfolio.vercel.app/)
+- ⚡ Fun fact: I think I am funny 😄
 
 ---
 
 ## 🎓 Education
 
-- **🎓 GGSIPU (USICT)** — B.Tech in Computer Science & Engineering (2024–2027) | **CGPA: 8.5**
-- **🎓 G.B. Pant Institute of Technology** — Diploma in Electrical Engineering (2021–2024) | **CGPA: 9.01**
+| Institution                       | Qualification                          | Duration  | CGPA |
+| --------------------------------- | -------------------------------------- | --------- | ---- |
+| GGSIPU (USICT)                    | B.Tech, Computer Science & Engineering | 2024–2027 | 8.5  |
+| G.B. Pant Institute of Technology | Diploma, Electrical Engineering        | 2021–2024 | 9.01 |
 
 ---
 
-## 💼 Experience
+## 💼 Professional Experience
 
-### 👨‍💻 AI Intern — Prodigal AI
-_Jan 2026 – Apr 2026 | Remote_
-- Developed AI-driven automation solutions and production ML pipelines.
-- Built a **PC Recommendation System** using supervised ML and intelligent agents for real-time, price-aware suggestions.
+### 🔐 Cyber Forensics Intern — Intelligence Fusion and Strategic Operations (IFSO)
 
-### 🔬 AI Research Intern — Cod4Bots Technologies (Coding Junior / Planto Ai)
-_Jun 2025 – Sep 2025 | Remote_
-- Conducted applied AI research with a focus on **Transformers, Generative AI, and LLMs** in a full-time capacity.
+**June 2026 – August 2026 | Onsite**
 
-### 🤖 AI/ML Intern — CodSoft
-_Jan 2025 – Feb 2025_
+- Gained practical exposure to digital forensics and AI/ML-driven investigation workflows.
+- Worked with Oxygen Forensics, CDR/IPDR analysis, Autopsy, OSINT and mobile forensics.
+- Built **CyberX SOC**, a unified cyber-police forensic investigation platform.
 
-### 🔧 Summer Trainee — Mercedes Benz
-_Feb 2023 – Apr 2023_
+### 🤖 AI Intern — Prodigal AI
 
-### ⚡ Intern — Delhi Transco Limited
-_Jun 2023 – Jul 2023_
+**January 2026 – April 2026 | Remote**
+
+- Developed and deployed production AI systems and intelligent automation solutions.
+- Built an agent-driven **PC Recommendation System** for real-time, price-aware hardware recommendations.
+- Developed conversational AI chatbots and agentic workflows.
+- Designed Node.js backend services to integrate ML models and chatbot pipelines through scalable APIs.
+
+### 🧠 AI Research Intern — Cod4Bots Technologies (Coding Junior / Planto AI)
+
+**June 2025 – September 2025 | Remote**
+
+- Led applied AI research as an intern team lead, focusing on Transformers, Generative AI and LLMs.
+- Developed RAG pipelines and fine-tuned LLMs using LoRA/PEFT and instruction tuning.
+- Built an AI-powered HR Assistant Chatbot to automate internal employee query resolution.
+
+### 🔧 Summer Trainee — Mercedes-Benz
+
+**February 2023 – April 2023 | Onsite**
+
+### ⚡ Electrical Intern — Delhi Transco Limited
+
+**June 2023 – July 2023 | Onsite**
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Technical Skills
 
-### 📚 Programming & Software Fundamentals
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="C" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" alt="Express.js" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" alt="Bash" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="40" height="40"/>
-</p>
+### 💻 Programming & Backend Development
 
-### 🤖 Machine Learning & AI
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" alt="TensorFlow" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" alt="PyTorch" width="40" height="40"/>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="Scikit-learn" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" alt="Pandas" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" alt="NumPy" width="40" height="40"/>
-  <img src="https://huggingface.co/front/assets/huggingface_logo.svg" alt="Hugging Face" width="40" height="40"/>
-  <img src="https://avatars.githubusercontent.com/u/126733545?s=200&v=4" alt="LangChain" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/nicknochnack/LangGraph/main/docs/static/img/logo.png" alt="LangGraph" width="40" height="40"/>
-  <img src="https://miro.medium.com/v2/resize:fit:1400/0*IOs1mIqP5ZCDJqI4.png" alt="RAG" width="40" height="40"/>
-</p>
+\<p align="left">
+&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg)" width="40" height="40" alt="C"/>
+&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg)" width="40" height="40" alt="C++"/>
+&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg)" width="40" height="40" alt="Python"/>
+&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg)" width="40" height="40" alt="Node.js"/>
+&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg)" width="40" height="40" alt="Express"/>
+&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg)" width="40" height="40" alt="FastAPI"/>
+&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg)" width="40" height="40" alt="Flask"/>
+\</p>
 
-### ⚡ Backend & DevOps
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" alt="FastAPI" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" alt="Flask" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" alt="Redis" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="Linux" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" width="40" height="40"/>
-</p>
+**Technologies:** C, C++, Python, SQL, Node.js, Express.js, Flask, FastAPI, REST APIs, Microservices.
 
-### 📊 Data & Visualization
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" alt="Matplotlib" width="40" height="40"/>
-  <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="Seaborn" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" alt="Jupyter" width="40" height="40"/>
-</p>
+### 🤖 Generative AI, Machine Learning & NLP
+
+\<p align="left">
+&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg)" width="40" height="40" alt="PyTorch"/>
+&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg)" width="40" height="40" alt="TensorFlow"/>
+&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/keras/keras-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/keras/keras-original.svg)" width="40" height="40" alt="Keras"/>
+&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg)" width="40" height="40" alt="Scikit-learn"/>
+&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg)" width="40" height="40" alt="Pandas"/>
+&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg)" width="40" height="40" alt="NumPy"/>
+&#x20; \<img src="[https://huggingface.co/front/assets/huggingface_logo.svg](https://huggingface.co/front/assets/huggingface_logo.svg)" width="40" height="40" alt="Hugging Face"/>
+\</p>
+
+**Technologies:**
+
+- Machine Learning: Regression, Decision Trees, Random Forest, SVM, K-Means, PCA.
+- Deep Learning: CNN, RNN, LSTM, GRU, Transformers, Encoder-Decoder.
+- Generative AI: LLMs, Prompt Engineering, RAG, LoRA/PEFT, Instruction Tuning.
+- Frameworks: LangChain, Hugging Face Transformers, Llama.cpp.
+- Models & APIs: GPT, Gemini, Ollama, OpenAI API.
+
+### 🔍 Embeddings, RAG & Vector Databases
+
+\<p align="left">
+&#x20; \<img src="[https://avatars.githubusercontent.com/u/126733545?s=200&v=4](https://avatars.githubusercontent.com/u/126733545?s=200\&v=4)" width="40" height="40" alt="LangChain"/>
+&#x20; \<img src="[https://raw.githubusercontent.com/nicknochnack/LangGraph/main/docs/static/img/logo.png](https://raw.githubusercontent.com/nicknochnack/LangGraph/main/docs/static/img/logo.png)" width="40" height="40" alt="LangGraph"/>
+\</p>
+
+- Retrieval-Augmented Generation (RAG)
+- FAISS, ChromaDB, Pinecone
+- TF-IDF, Word2Vec, GloVe
+- Sentence Embeddings & Cosine Similarity
+- Relevance Ranking & Semantic Search
+- Multi-Agent Systems and LangGraph
+
+### ⚙️ Databases, DevOps & Infrastructure
+
+\<p align="left">
+&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg)" width="40" height="40" alt="MongoDB"/>
+&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg)" width="40" height="40" alt="PostgreSQL"/>
+&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg)" width="40" height="40" alt="Redis"/>
+&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg)" width="40" height="40" alt="Docker"/>
+&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg)" width="40" height="40" alt="Linux"/>
+&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg)" width="40" height="40" alt="Git"/>
+&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg)" width="40" height="40" alt="GitHub"/>
+\</p>
+
+**Technologies:** MongoDB, PostgreSQL, Redis, Docker, Linux, Git, GitHub, CI/CD.
+
+### 🔐 Cybersecurity & Digital Forensics
+
+- Digital Forensics: Autopsy, Oxygen Forensics, Volatility3.
+- Reverse Engineering: Ghidra, MobSF.
+- Security: JWT Authentication, OAuth 2.0, RBAC.
+- Investigation: OSINT, CDR/IPDR Analysis, Network Forensics.
+- Threat Intelligence: VirusTotal, AbuseIPDB, Shodan, AlienVault OTX.
 
 ---
 
 ## 📌 Featured Projects
 
-### 🔹 **AutoPrint Automation System**
-> Scalable automated printing platform with real-time job processing  
-🔗 **Repo:** [View Project](https://github.com/Krishsharmacse/AutoPrint)  
-🛠️ **Tech:** Python, CUPS, Redis, Docker, Nginx, FastAPI
+### 🔹 1. AutoPrint Automation System (PrintX)
 
-### 🔹 **AI Resume Analyzer & Career Coach**
-> LLM-based resume evaluation & personalized interview coach using embeddings & cosine similarity  
-🔗 **Repo:** _Coming Soon_  
-🛠️ **Tech:** LangChain, Transformers, Hugging Face, Sentence Transformers, FAISS
+🌐 [Live Application](https://printx.qskip.in/) | 💻 [GitHub Repository](https://github.com/Krishsharmacse/AutoPrint)
 
-### 🔹 **Deepfake Detection System**
-> Real-time audio & video deepfake detection using advanced neural architectures  
-🛠️ **Tech:** CNN, BiLSTM, Transformers, PyTorch, OpenCV
+A full-stack, campus-wide remote printing platform that allows students to upload, pay for and print documents remotely.
 
-### 🔹 **Agentic AI System**
-> Multi-agent AI workflows using LangGraph & LLMs  
-🔗 **Repo:** [View Project](https://github.com/Krishsharmacse/Agentic-AI)  
-🛠️ **Tech:** LangGraph, OpenAI, FastAPI, Vector DB
+**Key Features:**
 
-### 🔹 **PC Recommendation System**
-> AI-powered price-aware PC build recommender using agents & ML  
-🛠️ **Tech:** Scikit-learn, LangChain, FastAPI, BeautifulSoup
+- Real-time print job processing using Redis and BullMQ.
+- Python microservice for Windows printer integration using pywin32.
+- JWT authentication, OTP email verification and RBAC.
+- Cashfree payment integration and Cloudinary PDF storage.
+- Rate limiting and secure user/admin workflows.
 
-### 🔹 **Health Chatbot (Gemma Model)**
-> Context-aware AI chatbot using the Gemma LLM  
-🛠️ **Tech:** Gemma, LangChain, Streamlit
+**Tech Stack:** Node.js, Express.js, Python, MongoDB, Redis, BullMQ, Docker.
 
-### 🔹 **Brain Tumor Detection (CNN)**
-> MRI image classification with hospital recommendation integration  
-📊 **Accuracy:** 92%  
-🛠️ **Tech:** TensorFlow, Keras, OpenCV
+### 🔹 2. Vishb Raksha Sutra — Multimodal Deepfake Detection System
 
-### 🔹 **Fake News Detection System**
-> NLP-based classification with LangGraph agents for real-time analysis  
-🛠️ **Tech:** Scikit-learn, NLP, TF-IDF, LangGraph
+💻 [GitHub Repository](https://github.com/Krishsharmacse/VERIFICATION-SYNDICATE)
 
-### 🔹 **Salary & Employee Prediction Systems**
-> Regression & ANN models on structured HR data  
-🛠️ **Tech:** PyTorch, Pandas, Scikit-learn
+A multimodal deepfake detection system combining computer vision, speech modeling and temporal sequence learning.
 
-### 🔹 **Bank Churn Prediction**
-> Customer churn analysis with imbalanced data handling  
-🛠️ **Tech:** XGBoost, Random Forest, SMOTE
+**Key Features:**
 
-### 🔹 **Customer Segmentation**
-> Behavioral clustering for targeted marketing  
-🛠️ **Tech:** Scikit-learn, PCA, K-Means, Seaborn
+- Video analysis using MTCNN, EfficientNet-B0 and BiLSTM.
+- YOLOv8-based face tracking and lip-sync mismatch detection.
+- Audio analysis using WavLM and MobileNet-LSTM.
+- FastAPI backend with automated monitoring and structured reporting.
+- ONNX-based edge deployment support.
 
-### 🔹 **Carbon Emission Prediction**
-> ML model estimating CO₂ emissions from vehicle data  
-🛠️ **Tech:** Linear Regression, Feature Engineering, Pandas
+**Tech Stack:** Python, PyTorch, WavLM, EfficientNet-B0, BiLSTM, YOLOv8, FastAPI, ONNX.
 
-### 🔹 **IoT Home Automation**
-> NodeMCU-based smart home system  
-🛠️ **Tech:** C++, Arduino, IoT
+### 🔹 3. CyberX SOC — Unified Cyber-Police Forensics Platform
+
+💻 [GitHub Repository](https://github.com/Krishsharmacse/IFSO-CYBER-FORENSICS-PROJECT)
+
+A browser-based digital forensics suite developed as the assigned cyber problem-statement project during the IFSO internship.
+
+**Key Features:**
+
+- Unified dashboard integrating 15 industry-standard forensic tools.
+- Threat intelligence integration with VirusTotal, AbuseIPDB, Shodan and AlienVault OTX.
+- Custom ML-based URL phishing detection using 29 engineered features.
+- Network forensics, email/EVTX log analysis and steganography detection.
+- Integrated forensic investigation workflows.
+
+**Tech Stack:** Python, FastAPI, SQLAlchemy, React, Vite, Random Forest, YARA, Ghidra, Autopsy, Volatility3.
+
+### 🔹 4. AI-COACH — AI Resume Analyzer & Interview Coach
+
+💻 [GitHub Repository](https://github.com/Krishsharmacse/AI-COACH)
+
+An AI-driven candidate evaluation and interview preparation platform combining resume analysis, semantic similarity and real-time AI interviews.
+
+**Key Features:**
+
+- PDF/DOCX resume parsing and structured extraction.
+- Skill-match scoring and recruiter-ready summaries.
+- Real-time mock HR interviews using WebSockets.
+- AI-generated follow-up questions and actionable feedback.
+- Candidate ranking using cosine similarity and rule-based heuristics.
+
+**Tech Stack:** Python, FastAPI, LLMs, FAISS, Sentence Embeddings, WebSockets, MongoDB.
+
+### 🔹 5. Verification Syndicate
+
+A multi-agent LangGraph pipeline for verifying news claims across text, audio and video modalities.
+
+**Key Features:**
+
+- Multi-agent verification workflows.
+- NLP and ensemble-based classification.
+- Multimodal claim analysis.
+- Language translation using the Bhasini API.
+
+**Tech Stack:** Python, LangGraph, NLP, Machine Learning, Ensemble Models.
+
+### 🔹 6. Brain Tumor Detection — NeuroscanAI
+
+💻 [GitHub Repository](https://github.com/Krishsharmacse/Brain-Tumour-Detector)
+
+CNN-based MRI image classification system for brain tumor detection.
+
+- Achieved **92% classification accuracy**.
+- Integrated a nearby-hospital location finder.
+
+**Tech Stack:** Python, TensorFlow, Keras, CNN, OpenCV.
+
+### 🔹 7. Healthcare Chatbot
+
+🌐 [Live Application](https://healthcare-chatbot-7-yh6w.onrender.com/)
+
+A context-aware medical assistant using Retrieval-Augmented Generation for information retrieval and AI-generated responses.
+
+**Tech Stack:** Python, RAG, Pinecone, Google Gemini.
+
+### 🔹 8. JalShakti — Rainwater Harvesting AI
+
+🌐 [Live Application](https://rtrwh-mu.vercel.app/)
+
+An AI-powered water conservation platform that transforms rooftop data into rainwater harvesting potential estimates and intelligent recommendations.
+
+**Tech Stack:** Next.js, AI, Data Processing.
 
 ---
 
-## 🏆 Achievements & Certifications
+## 🏆 Achievements
 
-### 🏅 Achievements
-- 🥇 **Top 10 Finalist** at **E-Raksha National Level Hackathon, IIT Delhi**
-- 🏆 **Finalist** at **Innerve Hackathon, IGDTUW**
-- 📌 **Participated** in **Smart India Hackathon (SIH) 2025**
+- 🥇 **Top 10 Finalist** — E-Raksha National Level Hackathon, IIT Delhi.
+- 🏆 **Finalist** — Innerve Hackathon, IGDTUW.
+- 🇮🇳 **Participant** — Smart India Hackathon (SIH) 2025.
 
-### 📜 Certifications
-- 🤖 **IBM AI Engineering** Certification
-- ☁️ **Microsoft Fundamentals of AI & ML**
-- 🧠 **Certified Generative AI Professional** — Oracle
-- 📊 **Cisco Data Science Essentials** with Python
+## 📜 Certifications
+
+- IBM AI Engineering Certification.
+- Microsoft Fundamentals of AI & ML.
+- Oracle Certified Generative AI Professional.
+- Cisco Data Science Essentials with Python.
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Statistics
 
-<p align="center">
-  <table align="center">
-    <tr>
-      <td align="center">
-        <img src="https://github-readme-stats.vercel.app/api?username=Krishsharmacse&show_icons=true&theme=tokyonight&hide_border=true" />
-      </td>
-      <td align="center">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Krishsharmacse&layout=compact&theme=tokyonight&hide_border=true" />
-      </td>
-    </tr>
-    <tr>
-      <td colspan="2" align="center">
-        <img src="https://github-readme-streak-stats.herokuapp.com/?user=Krishsharmacse&theme=tokyonight&hide_border=true" />
-      </td>
-    </tr>
-  </table>
-</p>
+\<p align="center">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=Krishsharmacse&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Krishsharmacse\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="180" alt="GitHub Stats"/>
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Krishsharmacse&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Krishsharmacse\&layout=compact\&theme=tokyonight\&hide_border=true)" height="180" alt="Top Languages"/>
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=Krishsharmacse&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=Krishsharmacse\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak"/>
+\</p>
 
 ---
 
 ## 🌐 Connect With Me
 
-<p align="center">
-  <a href="https://github.com/Krishsharmacse" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="40" height="40" style="margin: 0 10px;" />
-  </a>
-  <a href="https://www.linkedin.com/in/krish-sharma-212325282/" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="40" height="40" style="margin: 0 10px;" />
-  </a>
-  <a href="mailto:krishsharma1062@gmail.com" target="_blank">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Gmail_icon_%282020%29.svg" alt="Gmail" width="40" height="40" style="margin: 0 10px;" />
-  </a>
-  <a href="https://krish-sharma-portfolio.vercel.app/" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/chrome/chrome-original.svg" width="40" height="40" style="margin: 0 10px;" />
-  </a>
-</p>
+\<p align="center">   \<a href="[https://github.com/Krishsharmacse](https://github.com/Krishsharmacse)">     \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg)" width="40" height="40" alt="GitHub"/>   \</a>   \&nbsp;\&nbsp;   \<a href="[https://www.linkedin.com/in/krish-sharma-212325282/](https://www.linkedin.com/in/krish-sharma-212325282/)">     \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg)" width="40" height="40" alt="LinkedIn"/>   \</a>   \&nbsp;\&nbsp;   \<a href="mailto\:krishsharma1062\@gmail.com">     \<img src="[https://upload.wikimedia.org/wikipedia/commons/7/7e/Gmail_icon\_%282020%29.svg](https://upload.wikimedia.org/wikipedia/commons/7/7e/Gmail_icon_%282020%29.svg)" width="40" height="40" alt="Email"/>   \</a>   \&nbsp;\&nbsp;   \<a href="[https://krish-sharma-portfolio.vercel.app/](https://krish-sharma-portfolio.vercel.app/)">     \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/chrome/chrome-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/chrome/chrome-original.svg)" width="40" height="40" alt="Portfolio"/>   \</a> \</p>
+
+\<p align="center">   ⭐ From \<a href="[https://github.com/Krishsharmacse](https://github.com/Krishsharmacse)">Krish Sharma\</a> \</p>
